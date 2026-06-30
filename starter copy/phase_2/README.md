@@ -1,7 +1,7 @@
 # Project Title: AI-Powered Agentic Workflow for Project Management
 # Phase 2: Implement an agentic workflow using a predefined agent library.
 
-Congratulations on reaching Phase 2 of the project! In this phase, you'll use the agent classes from Phase 1 to implement an agentic workflow.
+ In this phase, you'll use the agent classes from Phase 1 to implement an agentic workflow.
 
 As you’ve learned, agentic workflows offer greater flexibility compared to traditional automation. Instead of fixed, prescriptive steps, AI agents collaborate to dynamically execute workflow variations.
 
